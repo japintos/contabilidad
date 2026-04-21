@@ -1,0 +1,601 @@
+/* =========================================================
+   estilos.css
+   Diseño minimalista y profesional.
+   - Paleta sobria (azul oscuro + gris claro + acento verde)
+   - Tipografía de sistema
+   - Enfocado en legibilidad de formularios y tablas contables
+   ========================================================= */
+
+/* ---------- Reset básico ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #f4f6f8;
+    color: #1f2937;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ---------- Barra superior ---------- */
+.topbar {
+    background: #1e3a5f;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.topbar h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.topbar nav a {
+    color: #cfd8e3;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-size: 0.95rem;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.topbar nav a:hover,
+.topbar nav a.activo {
+    color: #fff;
+    border-bottom-color: #4ade80;
+}
+
+/* ---------- Contenedores ---------- */
+.contenedor {
+    flex: 1;
+    width: 100%;
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.contenedor.ancho {
+    max-width: 1100px;
+}
+
+.tarjeta {
+    background: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #1e3a5f;
+    font-size: 1.3rem;
+    margin-bottom: 0.25rem;
+}
+
+.subtexto {
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Formulario ---------- */
+.campo {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+    color: #374151;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background: #fff;
+    color: #1f2937;
+    transition: border 0.15s, box-shadow 0.15s;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #1e3a5f;
+    box-shadow: 0 0 0 3px rgba(30,58,95,0.12);
+}
+
+.campo.error input,
+.campo.error select,
+.campo input.invalido {
+    border-color: #dc2626;
+}
+
+/* Info auxiliar bajo el campo (código + grupo + naturaleza de la cuenta) */
+.info-cuenta {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 0.82rem;
+    color: #4b5563;
+    min-height: 1.2em;
+}
+
+/* Hint del filtro por naturaleza (debajo de cada input de cuenta) */
+.hint-filtro {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.78rem;
+    color: #6b7280;
+    font-style: italic;
+    min-height: 1em;
+}
+
+/* Campo inline para checkbox de "sin filtro" */
+.campo-inline {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 0.6rem 0.8rem;
+}
+
+.check {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #374151;
+    font-weight: 500;
+}
+
+.check input[type="checkbox"] {
+    margin-top: 0.2rem;
+    width: 1rem;
+    height: 1rem;
+    accent-color: #1e3a5f;
+    cursor: pointer;
+}
+
+.check .ayuda {
+    display: block;
+    font-size: 0.78rem;
+    color: #6b7280;
+    font-weight: 400;
+    font-style: italic;
+    margin-top: 0.15rem;
+}
+
+.info-cuenta .codigo {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color: #1e3a5f;
+    font-weight: 600;
+}
+
+/* Píldoras / chips */
+.pill {
+    display: inline-block;
+    padding: 0.12rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.pill-deudora  { background: #dbeafe; color: #1e40af; }
+.pill-acreedora{ background: #dcfce7; color: #166534; }
+.pill-error    { background: #fee2e2; color: #991b1b; }
+
+.chip {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+    margin: 0.15rem 0.3rem 0.15rem 0;
+    background: #eef2f7;
+    color: #1e3a5f;
+    border-radius: 999px;
+    font-size: 0.82rem;
+}
+
+.resumen-plan {
+    padding-top: 0.25rem;
+}
+
+/* Filtro del Plan de Cuentas */
+.filtro-plan {
+    margin: 0.5rem 0 0.75rem 0;
+}
+
+.filtro-plan input {
+    width: 100%;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.filtro-plan input:focus {
+    outline: none;
+    border-color: #1e3a5f;
+    box-shadow: 0 0 0 3px rgba(30,58,95,0.12);
+}
+
+/* ---------- Botones ---------- */
+.acciones {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.btn-primario,
+.btn-secundario {
+    padding: 0.65rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.btn-primario {
+    background: #1e3a5f;
+    color: #fff;
+}
+
+.btn-primario:hover {
+    background: #162c49;
+}
+
+.btn-secundario {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.btn-secundario:hover {
+    background: #d1d5db;
+}
+
+/* ---------- Mensajes ---------- */
+.mensaje {
+    margin-top: 0.5rem;
+    padding: 0;
+    font-size: 0.9rem;
+    min-height: 1.2em;
+}
+
+.mensaje.exito {
+    color: #047857;
+    background: #d1fae5;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border-left: 3px solid #047857;
+}
+
+.mensaje.error {
+    color: #991b1b;
+    background: #fee2e2;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border-left: 3px solid #991b1b;
+}
+
+/* ---------- Tabs (página ver.html) ---------- */
+.tabs {
+    display: flex;
+    gap: 0.25rem;
+    border-bottom: 1px solid #d1d5db;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 0.7rem 1.1rem;
+    font-size: 0.95rem;
+    color: #6b7280;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    font-weight: 500;
+    transition: all 0.15s;
+}
+
+.tab:hover {
+    color: #1e3a5f;
+}
+
+.tab.activo {
+    color: #1e3a5f;
+    border-bottom-color: #1e3a5f;
+    font-weight: 600;
+}
+
+.panel {
+    display: none;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.panel.activo {
+    display: block;
+}
+
+/* ---------- Tablas ---------- */
+.tabla-wrap {
+    overflow-x: auto;
+    margin-top: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+table thead {
+    background: #1e3a5f;
+    color: #fff;
+}
+
+table th,
+table td {
+    padding: 0.65rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+table th {
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+table tbody tr:hover {
+    background: #eef2f7;
+}
+
+/* Celdas numéricas alineadas a la derecha */
+table td.num,
+table th.num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Fila de totales/subencabezado por cuenta en el Mayor */
+table tr.subcuenta td {
+    background: #eef2f7;
+    font-weight: 600;
+    color: #1e3a5f;
+}
+
+/* ---------- Toolbar (arriba de las pestañas) ---------- */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.toolbar-info {
+    font-weight: 500;
+    color: #1e3a5f;
+}
+
+.toolbar-info #infoPestaña {
+    font-size: 1rem;
+    color: #1e3a5f;
+    font-weight: 600;
+}
+
+.toolbar-acciones {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.btn-danger {
+    padding: 0.55rem 1rem;
+    border: 1px solid #dc2626;
+    border-radius: 6px;
+    background: #fff;
+    color: #dc2626;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+    color: #fff;
+}
+
+/* Encabezado que solo se ve al imprimir */
+.encabezado-imprimir {
+    display: none;
+}
+
+/* ---------- Pie ---------- */
+.pie {
+    text-align: center;
+    padding: 1rem;
+    color: #6b7280;
+    font-size: 0.8rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    .topbar {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 1rem;
+    }
+    .topbar nav a {
+        margin: 0 0.75rem;
+    }
+    .tarjeta {
+        padding: 1.25rem;
+    }
+    .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* ==========================================================
+   Estilos de impresión
+   - Oculta barra superior, pestañas, toolbar y pie.
+   - Muestra solo el panel activo por defecto.
+   - En "modo-imprimir-todo" muestra TODOS los paneles uno
+     tras otro con salto de página.
+   ========================================================== */
+@media print {
+    @page {
+        size: A4;
+        margin: 1.5cm 1.2cm;
+    }
+
+    body {
+        background: #fff !important;
+        color: #000 !important;
+        font-size: 11pt;
+        padding: 5px !important;
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .no-imprimir,
+    .topbar,
+    .tabs,
+    .toolbar,
+    .pie,
+    .filtro-plan {
+        display: none !important;
+    }
+
+    .contenedor,
+    .contenedor.ancho {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .encabezado-imprimir {
+        display: block;
+        text-align: center;
+        border-bottom: 2px solid #1e3a5f;
+        margin-bottom: 1rem;
+        padding-bottom: 0.6rem;
+    }
+
+    .encabezado-imprimir h1 {
+        font-size: 16pt;
+        color: #1e3a5f;
+        margin: 0;
+    }
+
+    .encabezado-imprimir h2 {
+        font-size: 13pt;
+        color: #374151;
+        margin: 0.2rem 0 0;
+    }
+
+    .encabezado-imprimir .fecha {
+        font-size: 9pt;
+        color: #6b7280;
+        margin-top: 0.3rem;
+    }
+
+    /* Por defecto: solo el panel activo */
+    .panel {
+        display: none !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        page-break-inside: avoid;
+    }
+
+    .panel.activo {
+        display: block !important;
+    }
+
+    /* Modo "Imprimir todo": todos los paneles uno detrás de otro */
+    body.modo-imprimir-todo .panel {
+        display: block !important;
+        page-break-after: always;
+        margin-bottom: 1rem;
+    }
+
+    body.modo-imprimir-todo .panel:last-child {
+        page-break-after: auto;
+    }
+
+    body.modo-imprimir-todo .panel h2 {
+        border-top: 1px solid #d1d5db;
+        padding-top: 0.6rem;
+        margin-top: 0.8rem;
+    }
+
+    /* Tablas en blanco y negro, más legibles al imprimir */
+    table thead {
+        background: #1e3a5f !important;
+        color: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    table th,
+    table td {
+        border: 1px solid #9ca3af;
+        padding: 0.35rem 0.5rem;
+        font-size: 10pt;
+    }
+
+    table tbody tr:nth-child(even) {
+        background: #f3f4f6 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    table tr.subcuenta td {
+        background: #e5e7eb !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

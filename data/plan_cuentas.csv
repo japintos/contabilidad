@@ -1,0 +1,173 @@
+codigo,cuenta,grupo,rubro,naturaleza
+1.1.1.1,Caja,ACTIVO,Disponibilidades,deudora
+1.1.1.2,Banco,ACTIVO,Disponibilidades,deudora
+1.1.1.3,Previsión por fluctuación de la moneda,ACTIVO,Disponibilidades,deudora
+1.1.1.4,Fondos rotatorios,ACTIVO,Disponibilidades,deudora
+1.1.2.1,Inversiones temporarias,ACTIVO,Inversiones financieras,deudora
+1.1.2.2,Títulos y valores,ACTIVO,Inversiones financieras,deudora
+1.1.2.3,Préstamos Financieros Otorgados,ACTIVO,Inversiones financieras,deudora
+1.1.3.1,Previsión por fluctuación de la moneda - Inversiones financieras,ACTIVO,Inversiones financieras,acreedora
+1.1.3.2,Previsión por diferencia de cotización,ACTIVO,Inversiones financieras,acreedora
+1.1.4.1,Cuentas a cobrar,ACTIVO,Créditos,deudora
+1.1.4.2,Documentos a cobrar a Corto Plazo,ACTIVO,Créditos,deudora
+1.1.4.3,Anticipos,ACTIVO,Créditos,deudora
+1.1.4.4,Gastos pagados por adelantado,ACTIVO,Créditos,deudora
+1.1.4.5,Préstamos otorgados,ACTIVO,Créditos,deudora
+1.1.4.6,Deudores en Gestión Judicial,ACTIVO,Créditos,deudora
+1.1.4.9,Otros créditos,ACTIVO,Créditos,deudora
+1.1.5.1,Previsión para incobrables por Cuentas a Cobrar,ACTIVO,Créditos,acreedora
+1.1.5.2,Previsión para incobrables por Documentos a Cobrar,ACTIVO,Créditos,acreedora
+1.1.5.9,Previsión para Incobrables por Otros Créditos,ACTIVO,Créditos,acreedora
+1.1.6.1,Existencias de productos terminados,ACTIVO,Bienes de cambio,deudora
+1.1.6.2,Existencias de productos en proceso,ACTIVO,Bienes de cambio,deudora
+1.1.6.3,Existencias de materiales suministros y materias primas,ACTIVO,Bienes de cambio,deudora
+1.1.6.4,Existencias de productos estratégicos,ACTIVO,Bienes de cambio,deudora
+1.1.7.1,Materiales Suministros y Materias Primas,ACTIVO,Bienes de Consumo,deudora
+1.1.7.9,Otros bienes de consumo,ACTIVO,Bienes de Consumo,deudora
+1.1.8.1,Agencias y Sucursales Bancarias,ACTIVO,Recaudación en Tránsito,deudora
+1.1.8.2,Bancos Perceptores,ACTIVO,Recaudación en Tránsito,deudora
+1.1.8.3,Banco Central Cámara Compensadora,ACTIVO,Recaudación en Tránsito,deudora
+1.1.8.4,Banco de la Nación Argentina Recaudación Impositiva,ACTIVO,Recaudación en Tránsito,deudora
+1.1.8.5,Cuenta Provincias Coparticipación,ACTIVO,Recaudación en Tránsito,deudora
+1.1.9.9,Otros Activos a Asignar,ACTIVO,Otros activos,deudora
+1.2.1.1,Cuentas a cobrar a largo plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.2,Documentos a cobrar a largo plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.3,Adelantos a proveedores y contratistas a largo plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.4,Gastos pagados por adelantado a largo plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.5,Préstamos Otorgados a Largo Plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.6,Fondos Fiduciarios,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.7,Deudores en Gestión Judicial a Largo Plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.1.9,Otros créditos a cobrar a largo plazo,ACTIVO,Créditos a Largo Plazo,deudora
+1.2.2.1,Previsión para incobrables por cuentas a Cobrar a Largo Plazo,ACTIVO,Créditos a Largo Plazo,acreedora
+1.2.2.2,Previsión para incobrables por documentos a cobrar a largo plazo,ACTIVO,Créditos a Largo Plazo,acreedora
+1.2.2.9,Previsión para Incobrables por Otros Créditos a Cobrar a Largo Plazo,ACTIVO,Créditos a Largo Plazo,acreedora
+1.2.3.1,Acciones y aportes de capital,ACTIVO,Inversiones financieras a Largo Plazo,deudora
+1.2.3.2,Títulos y valores a largo plazo,ACTIVO,Inversiones financieras a Largo Plazo,deudora
+1.2.3.3,Participaciones de Capital,ACTIVO,Inversiones financieras a Largo Plazo,deudora
+1.2.3.4,Préstamos Financieros otorgados a largo plazo,ACTIVO,Inversiones financieras a Largo Plazo,deudora
+1.2.4.1,Previsión por fluctuación de la moneda a largo plazo,ACTIVO,Inversiones financieras a Largo Plazo,acreedora
+1.2.4.2,Previsión por diferencia de cotización a largo plazo,ACTIVO,Inversiones financieras a Largo Plazo,acreedora
+1.2.5.1,Edificios e instalaciones,ACTIVO,Bienes de uso,deudora
+1.2.5.2,Tierras y terrenos,ACTIVO,Bienes de uso,deudora
+1.2.5.3,Maquinaria y equipo,ACTIVO,Bienes de uso,deudora
+1.2.5.4,Equipo militar y de seguridad,ACTIVO,Bienes de uso,deudora
+1.2.5.5,Construcciones en proceso en bienes de dominio privado,ACTIVO,Bienes de uso,deudora
+1.2.5.6,Construcciones en proceso en bienes de dominio público,ACTIVO,Bienes de uso,deudora
+1.2.5.7,Bienes de Dominio Público,ACTIVO,Bienes de uso,deudora
+1.2.5.9,Otros bienes de uso,ACTIVO,Bienes de uso,deudora
+1.2.6.1,Amortización Edificios e Instalaciones,ACTIVO,Amortizaciones,acreedora
+1.2.6.3,Amortización Maquinaria y Equipo,ACTIVO,Amortizaciones,acreedora
+1.2.6.4,Amortización Equipo Militar y de Seguridad,ACTIVO,Amortizaciones,acreedora
+1.2.6.5,Previsiones Bienes de Uso,ACTIVO,Amortizaciones,acreedora
+1.2.6.9,Amortización Otros Bienes de Uso,ACTIVO,Amortizaciones,acreedora
+1.2.7.1,Activos intangibles,ACTIVO,Bienes inmateriales,deudora
+1.2.8.1,Amortización Activos Intangibles,ACTIVO,Bienes inmateriales,acreedora
+1.2.9.9,Otros Activos a asignar a Largo Plazo,ACTIVO,Otros Activos a Largo Plazo,deudora
+2.1.1.1,Cuentas comerciales a pagar,PASIVO,Deudas,acreedora
+2.1.1.2,Contratistas,PASIVO,Deudas,acreedora
+2.1.1.3,Gastos en personal a pagar,PASIVO,Deudas,acreedora
+2.1.1.4,Retenciones a pagar,PASIVO,Deudas,acreedora
+2.1.1.5,Prestaciones de la seguridad social a pagar,PASIVO,Deudas,acreedora
+2.1.1.6,Impuestos a pagar,PASIVO,Deudas,acreedora
+2.1.1.7,Intereses a pagar,PASIVO,Deudas,acreedora
+2.1.1.8,Transferencias a pagar,PASIVO,Deudas,acreedora
+2.1.1.9,Otras cuentas a pagar,PASIVO,Deudas,acreedora
+2.1.2.1,Documentos a pagar,PASIVO,Deuda documentada a pagar,acreedora
+2.1.2.2,Préstamos a pagar,PASIVO,Deuda documentada a pagar,acreedora
+2.1.2.3,Letras de Tesorería,PASIVO,Deuda documentada a pagar,acreedora
+2.1.3.1,Intereses a Devengar a Corto Plazo,PASIVO,Intereses a devengar,acreedora
+2.1.3.9,Otros Intereses a Devengar a Corto Plazo,PASIVO,Intereses a devengar,acreedora
+2.1.4.1,Impuestos directos a coparticipar,PASIVO,Impuestos a Coparticipar,acreedora
+2.1.4.2,Impuestos indirectos a coparticipar,PASIVO,Impuestos a Coparticipar,acreedora
+2.1.5.1,Porción corriente de deudas no documentadas a largo plazo,PASIVO,Porción Corriente PNC,acreedora
+2.1.5.2,Porción corriente de deudas documentadas a largo plazo,PASIVO,Porción Corriente PNC,acreedora
+2.1.5.3,Porción corriente de la deuda pública,PASIVO,Porción Corriente PNC,acreedora
+2.1.5.4,Porción corriente de los préstamos a largo plazo,PASIVO,Porción Corriente PNC,acreedora
+2.1.5.9,Porción corriente de otros pasivos no corrientes,PASIVO,Porción Corriente PNC,acreedora
+2.1.6.1,Ingresos diferidos,PASIVO,Pasivos diferidos,acreedora
+2.1.7.1,Previsiones para autoseguro,PASIVO,Previsiones,acreedora
+2.1.7.2,Previsiones por Juicios,PASIVO,Previsiones,acreedora
+2.1.7.9,Otras previsiones,PASIVO,Previsiones,acreedora
+2.1.8.1,Fondos en garantía,PASIVO,Fondos de terceros y en garantía,acreedora
+2.1.8.2,Fondos de terceros,PASIVO,Fondos de terceros y en garantía,acreedora
+2.1.9.1,Deudas por operaciones especiales,PASIVO,Otros pasivos,acreedora
+2.1.9.2,Recaudación a distribuir,PASIVO,Otros pasivos,acreedora
+2.1.9.9,Otros Pasivos a Asignar,PASIVO,Otros pasivos,acreedora
+2.2.1.1,Cuentas comerciales a pagar a largo plazo,PASIVO,Deudas a largo plazo,acreedora
+2.2.1.2,Deudas con provincias a largo plazo,PASIVO,Deudas a largo plazo,acreedora
+2.2.1.9,Otras deudas a pagar a largo plazo,PASIVO,Deudas a largo plazo,acreedora
+2.2.2.1,Documentos a pagar a largo plazo,PASIVO,Deuda documentada LP,acreedora
+2.2.3.1,Deuda pública interna,PASIVO,Deuda Pública,acreedora
+2.2.3.2,Deuda pública externa,PASIVO,Deuda Pública,acreedora
+2.2.4.1,Préstamos internos a pagar a largo plazo,PASIVO,Préstamos a largo plazo,acreedora
+2.2.4.2,Préstamos externos a pagar a largo plazo,PASIVO,Préstamos a largo plazo,acreedora
+2.2.5.1,Diferencia de Cambio por Fluctuación de la Moneda,PASIVO,Pasivos diferidos a largo plazo,acreedora
+2.2.5.2,Recursos Tributarios a Distribuir por pagarés de la moratoria impositiva,PASIVO,Pasivos diferidos a largo plazo,acreedora
+2.2.5.9,Otros Pasivos Diferidos a Largo Plazo,PASIVO,Pasivos diferidos a largo plazo,acreedora
+2.2.6.1,Previsiones para autoseguro a largo plazo,PASIVO,Previsiones LP,acreedora
+2.2.6.2,Reservas técnicas,PASIVO,Previsiones LP,acreedora
+2.2.6.3,Previsiones por juicios a largo plazo,PASIVO,Previsiones LP,acreedora
+2.2.6.9,Otras previsiones a largo plazo,PASIVO,Previsiones LP,acreedora
+2.2.7.1,Intereses a Devengar a Largo Plazo,PASIVO,Intereses a Devengar LP,acreedora
+2.2.7.9,Otros Intereses a Devengar a Largo Plazo,PASIVO,Intereses a Devengar LP,acreedora
+2.2.9.9,Otros Pasivos a Asignar a largo plazo,PASIVO,Otros Pasivos a LP,acreedora
+3.1.1,Capital Fiscal,PATRIMONIO,Hacienda Pública,acreedora
+3.1.2.1,Transferencias de Capital (HP),PATRIMONIO,Hacienda Pública,acreedora
+3.1.2.2,Contribuciones recibidas (HP),PATRIMONIO,Hacienda Pública,acreedora
+3.1.3.1,Resultado de Ejercicios Anteriores (HP),PATRIMONIO,Hacienda Pública,acreedora
+3.1.3.2,Resultado del Ejercicio (HP),PATRIMONIO,Hacienda Pública,acreedora
+3.1.4.1,Variaciones Patrimoniales AC Res SH 47/97,PATRIMONIO,Hacienda Pública,acreedora
+3.1.4.2,Variaciones Patrimoniales AC DA JGM 56/99,PATRIMONIO,Hacienda Pública,acreedora
+3.2.1,Capital Institucional,PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.2.1,Transferencias de Capital (PI),PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.2.2,Contribuciones recibidas (PI),PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.3.1,Resultados de Ejercicios Anteriores (PI),PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.3.2,Resultado del Ejercicio (PI),PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.4.1,Variaciones Patrimoniales OD Res SH 47/97,PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.4.2,Variaciones Patrimoniales OD DA JGM 56/99,PATRIMONIO,Patrimonio Institucional,acreedora
+3.2.5.1,Reserva Institucional,PATRIMONIO,Patrimonio Institucional,acreedora
+5.1.1.1,Impuestos Directos,RECURSOS,Ingresos tributarios,acreedora
+5.1.1.2,Impuestos Indirectos (recurso),RECURSOS,Ingresos tributarios,acreedora
+5.1.2.1,Contribuciones a la Seguridad Social,RECURSOS,Contribuciones a la Seguridad Social,acreedora
+5.1.2.9,Otras Contribuciones,RECURSOS,Contribuciones a la Seguridad Social,acreedora
+5.1.3.1,Tasas,RECURSOS,Ingresos no tributarios,acreedora
+5.1.3.2,Derechos,RECURSOS,Ingresos no tributarios,acreedora
+5.1.3.9,Otros no Tributarios,RECURSOS,Ingresos no tributarios,acreedora
+5.1.4,Ventas,RECURSOS,Venta de bienes y servicios,acreedora
+5.1.5.1,Intereses ganados,RECURSOS,Rentas de la propiedad,acreedora
+5.1.5.2,Dividendos,RECURSOS,Rentas de la propiedad,acreedora
+5.1.5.3,Arrendamientos cobrados,RECURSOS,Rentas de la propiedad,acreedora
+5.1.5.4,Derechos sobre Bienes Intangibles,RECURSOS,Rentas de la propiedad,acreedora
+5.1.6.1,Transferencias del Sector Privado,RECURSOS,Transferencias recibidas,acreedora
+5.1.6.2,Transferencias Corrientes del Sector Público,RECURSOS,Transferencias recibidas,acreedora
+5.1.6.3,Transferencias del Sector Externo,RECURSOS,Transferencias recibidas,acreedora
+5.1.7.1,Contribuciones de la Administración Central,RECURSOS,Contribuciones recibidas,acreedora
+5.1.7.2,Contribuciones de los Organismos Descentralizados,RECURSOS,Contribuciones recibidas,acreedora
+5.1.7.3,Contribuciones de los Organismos de Seguridad Social,RECURSOS,Contribuciones recibidas,acreedora
+5.1.9.1,Diferencias de Cambio (ingreso),RECURSOS,Otros ingresos,acreedora
+5.1.9.2,Diferencias de Cotización (ingreso),RECURSOS,Otros ingresos,acreedora
+5.1.9.9,Otros ingresos,RECURSOS,Otros ingresos,acreedora
+6.1.1.1,Remuneraciones,GASTOS,Gastos de consumo,deudora
+6.1.1.2,Bienes y Servicios,GASTOS,Gastos de consumo,deudora
+6.1.1.3,Impuestos Indirectos (gasto),GASTOS,Gastos de consumo,deudora
+6.1.1.4,Amortización,GASTOS,Gastos de consumo,deudora
+6.1.1.5,Cuentas Incobrables,GASTOS,Gastos de consumo,deudora
+6.1.1.6,Pérdida por Autoseguro Reservas Técnicas y Otras,GASTOS,Gastos de consumo,deudora
+6.1.2.1,Intereses pagados,GASTOS,Rentas de la propiedad,deudora
+6.1.2.2,Arrendamientos pagados,GASTOS,Rentas de la propiedad,deudora
+6.1.2.3,Derechos sobre Bienes Inmateriales,GASTOS,Rentas de la propiedad,deudora
+6.1.3,Prestaciones de la seguridad social,GASTOS,Prestaciones,deudora
+6.1.5.1,Transferencias al Sector Privado,GASTOS,Transferencias otorgadas,deudora
+6.1.5.2,Transferencias Corrientes al Sector Público,GASTOS,Transferencias otorgadas,deudora
+6.1.5.3,Transferencias al Sector Externo,GASTOS,Transferencias otorgadas,deudora
+6.1.6.1,Contribuciones a la Administración Central,GASTOS,Contribuciones otorgadas,deudora
+6.1.6.2,Contribuciones a Organismos Descentralizados,GASTOS,Contribuciones otorgadas,deudora
+6.1.6.3,Contribuciones a Organismos de la Seguridad Social,GASTOS,Contribuciones otorgadas,deudora
+6.1.9.1,Diferencias de Cambio (gasto),GASTOS,Otras pérdidas,deudora
+6.1.9.2,Diferencias de Cotización (gasto),GASTOS,Otras pérdidas,deudora
+6.1.9.3,Pérdidas por juicios,GASTOS,Otras pérdidas,deudora
+6.1.9.9,Otras pérdidas,GASTOS,Otras pérdidas,deudora
+7.1,Resumen de Ingresos y Gastos,CIERRE,Cuentas de cierre,acreedora
+7.2,Ahorro de la Gestión,CIERRE,Cuentas de cierre,acreedora
+7.3,Desahorro de la Gestión,CIERRE,Cuentas de cierre,deudora
+1.1.4.0,Clientes,ACTIVO,Créditos,deudora

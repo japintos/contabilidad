@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!--
+  ver.html
+  Página de visualización que muestra las tablas de Diario, Mayor y Balance
+  leyendo los archivos CSV a través de php/leer.php (devuelve JSON).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registros Contables</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="topbar no-imprimir">
+        <h1>Contabilidad Automatizada</h1>
+        <nav>
+            <a href="index.html">Nueva Venta</a>
+            <a href="asiento.html">Asiento Libre</a>
+            <a href="ver.html" class="activo">Ver Registros</a>
+        </nav>
+    </header>
+
+    <main class="contenedor ancho">
+
+        <!-- Barra de acciones (imprimir / reiniciar) -->
+        <div class="toolbar no-imprimir" id="toolbar">
+            <div class="toolbar-info">
+                <span id="infoPestaña" class="subtexto">Libro Diario</span>
+            </div>
+            <div class="toolbar-acciones">
+                <button type="button" id="btnImprimir" class="btn-secundario">Imprimir libro actual</button>
+                <button type="button" id="btnImprimirTodo" class="btn-secundario">Imprimir todo</button>
+                <button type="button" id="btnBorrar" class="btn-danger">Borrar todos los registros</button>
+            </div>
+        </div>
+
+        <!-- Encabezado que aparece SOLO al imprimir -->
+        <div class="encabezado-imprimir" id="encabezadoImprimir" aria-hidden="true"></div>
+
+        <!-- Pestañas para alternar entre Diario, Mayor y Balance -->
+        <div class="tabs no-imprimir">
+            <button class="tab activo" data-tab="diario">Libro Diario</button>
+            <button class="tab" data-tab="mayor">Libro Mayor</button>
+            <button class="tab" data-tab="balance">Balance de Sumas y Saldos</button>
+            <button class="tab" data-tab="ventas">Ventas</button>
+            <button class="tab" data-tab="plan">Plan de Cuentas</button>
+        </div>
+
+        <!-- Contenedores de cada vista -->
+        <section id="diario" class="panel activo">
+            <h2>Libro Diario</h2>
+            <p class="subtexto">Asientos contables generados automáticamente a partir de cada venta.</p>
+            <div class="tabla-wrap"><table id="tablaDiario"></table></div>
+        </section>
+
+        <section id="mayor" class="panel">
+            <h2>Libro Mayor</h2>
+            <p class="subtexto">Movimientos agrupados por cuenta, con saldo acumulado.</p>
+            <div class="tabla-wrap"><table id="tablaMayor"></table></div>
+        </section>
+
+        <section id="balance" class="panel">
+            <h2>Balance de Sumas y Saldos</h2>
+            <p class="subtexto">Consolidado de todas las cuentas con totales y saldo.</p>
+            <div class="tabla-wrap"><table id="tablaBalance"></table></div>
+        </section>
+
+        <section id="ventas" class="panel">
+            <h2>Ventas Registradas</h2>
+            <p class="subtexto">Detalle original de las ventas cargadas desde el formulario.</p>
+            <div class="tabla-wrap"><table id="tablaVentas"></table></div>
+        </section>
+
+        <section id="plan" class="panel">
+            <h2>Plan de Cuentas</h2>
+            <p class="subtexto">
+                Cuentas identificadas desde <code>glosario.pdf</code>. Se usan para
+                clasificar automáticamente cada asiento por naturaleza (deudora o acreedora).
+            </p>
+            <div class="filtro-plan">
+                <input type="text" id="filtroPlan" placeholder="Filtrar por código, cuenta, grupo o rubro...">
+            </div>
+            <div class="tabla-wrap"><table id="tablaPlan"></table></div>
+        </section>
+
+    </main>
+
+    <footer class="pie no-imprimir">
+        <small>Sistema contable basado en archivos CSV • PHP + JS</small>
+    </footer>
+
+    <script src="js/visor.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!--
+  asiento.html
+  Formulario para registrar un asiento contable LIBRE usando cualquier
+  cuenta del Plan de Cuentas (extraído del glosario).
+  El sistema identifica la cuenta, determina su naturaleza (deudora o
+  acreedora) y la registra correctamente en Diario, Mayor y Balance.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asiento Libre - Contabilidad</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <h1>Contabilidad Automatizada</h1>
+        <nav>
+            <a href="index.html">Nueva Venta</a>
+            <a href="asiento.html" class="activo">Asiento Libre</a>
+            <a href="ver.html">Ver Registros</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="tarjeta">
+            <h2>Registrar Asiento Contable</h2>
+            <p class="subtexto">
+                Elegí cualquier cuenta del <strong>Plan de Cuentas</strong>
+                (basado en el glosario). El sistema la identifica automáticamente
+                y registra el asiento aplicando la naturaleza correcta (deudora o
+                acreedora).
+            </p>
+
+            <form id="formAsiento" novalidate>
+                <div class="campo">
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="campo campo-inline">
+                    <label class="check">
+                        <input type="checkbox" id="sinFiltro">
+                        <span>Permitir contrapartida de igual naturaleza
+                            <small class="ayuda">(por defecto, si el Debe es deudora el Haber se filtra a acreedoras y viceversa)</small>
+                        </span>
+                    </label>
+                </div>
+
+                <div class="campo">
+                    <label for="cuenta_debe">Cuenta Debe</label>
+                    <input type="text" id="cuenta_debe" name="cuenta_debe"
+                           list="listaDebe" placeholder="Empezá a escribir..." autocomplete="off" required>
+                    <small id="infoDebe" class="info-cuenta"></small>
+                    <small id="hintDebe" class="hint-filtro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="cuenta_haber">Cuenta Haber</label>
+                    <input type="text" id="cuenta_haber" name="cuenta_haber"
+                           list="listaHaber" placeholder="Empezá a escribir..." autocomplete="off" required>
+                    <small id="infoHaber" class="info-cuenta"></small>
+                    <small id="hintHaber" class="hint-filtro"></small>
+                </div>
+
+                <datalist id="listaDebe"></datalist>
+                <datalist id="listaHaber"></datalist>
+
+                <div class="campo">
+                    <label for="importe">Importe</label>
+                    <input type="number" id="importe" name="importe" step="0.01" min="0.01" placeholder="0.00" required>
+                </div>
+
+                <div class="campo">
+                    <label for="concepto">Concepto / Detalle</label>
+                    <textarea id="concepto" name="concepto" rows="2" placeholder="Descripción del asiento (opcional)"></textarea>
+                </div>
+
+                <div id="mensaje" class="mensaje" role="alert" aria-live="polite"></div>
+
+                <div class="acciones">
+                    <button type="submit" class="btn-primario">Registrar asiento</button>
+                    <button type="reset" class="btn-secundario">Limpiar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="tarjeta">
+            <h3>Plan de Cuentas disponible</h3>
+            <p class="subtexto">
+                Todas las cuentas son extraídas del <code>glosario.pdf</code>.
+                Pasá por <a href="ver.html">Ver Registros</a> para explorar el plan completo en formato tabla.
+            </p>
+            <div id="resumenPlan" class="resumen-plan"></div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <small>Sistema contable basado en archivos CSV · Plan de cuentas según glosario</small>
+    </footer>
+
+    <script src="js/asiento.js"></script>
+</body>
+</html>

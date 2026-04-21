@@ -1,0 +1,38 @@
+# ======================================
+# .gitignore - Contabilidad automatizada
+# ======================================
+
+# ----- Datos runtime generados por el sistema -----
+# Estos CSV se regeneran solos con el uso (form de venta o asiento libre).
+# Así cualquiera que clone el repo arranca con los libros vacíos.
+data/ventas.csv
+data/diario.csv
+data/mayor.csv
+data/balance.csv
+
+# NO ignorar plan_cuentas.csv ni glosario.pdf:
+# son fuente del sistema y deben estar versionados.
+!data/plan_cuentas.csv
+!data/glosario.pdf
+
+# ----- Entornos / dependencias -----
+vendor/
+node_modules/
+composer.lock
+
+# ----- Logs / temporales -----
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# ----- Editor / IDE -----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----- Config local de Cursor -----
+.cursor/
